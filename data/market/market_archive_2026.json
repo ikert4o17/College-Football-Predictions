@@ -213215,10 +213215,48 @@
               "total": 40.5
             }
           ]
+        },
+        {
+          "captured_at": "2026-11-29T23:40:47.074622+00:00",
+          "commence_time": "2026-12-12T20:00:00Z",
+          "consensus_home_spread": -1.0,
+          "consensus_total": 40.5,
+          "spread_books": 4,
+          "total_books": 4,
+          "books": [
+            {
+              "key": "draftkings",
+              "title": "DraftKings",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -1.5,
+              "total": 40.5
+            },
+            {
+              "key": "fanduel",
+              "title": "FanDuel",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": 1.5,
+              "total": 40.5
+            },
+            {
+              "key": "betrivers",
+              "title": "BetRivers",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -1.0,
+              "total": 40.5
+            },
+            {
+              "key": "betmgm",
+              "title": "BetMGM",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -1.0,
+              "total": 40.5
+            }
+          ]
         }
       ],
       "latest_pre_kickoff": {
-        "captured_at": "2026-11-29T23:08:58.006944+00:00",
+        "captured_at": "2026-11-29T23:40:47.074622+00:00",
         "commence_time": "2026-12-12T20:00:00Z",
         "consensus_home_spread": -1.0,
         "consensus_total": 40.5,
@@ -213228,28 +213266,28 @@
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -1.5,
             "total": 40.5
           },
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": 1.5,
             "total": 40.5
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -1.0,
             "total": 40.5
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -1.0,
             "total": 40.5
           }
@@ -1334908,10 +1334946,83 @@
               "total": 58.0
             }
           ]
+        },
+        {
+          "captured_at": "2026-11-29T23:40:47.074622+00:00",
+          "commence_time": "2026-12-05T01:00:00Z",
+          "consensus_home_spread": -16.5,
+          "consensus_total": 58.0,
+          "spread_books": 9,
+          "total_books": 9,
+          "books": [
+            {
+              "key": "fanduel",
+              "title": "FanDuel",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -16.5,
+              "total": 57.5
+            },
+            {
+              "key": "draftkings",
+              "title": "DraftKings",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -16.5,
+              "total": 57.5
+            },
+            {
+              "key": "betonlineag",
+              "title": "BetOnline.ag",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -16.0,
+              "total": 58.0
+            },
+            {
+              "key": "lowvig",
+              "title": "LowVig.ag",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -16.0,
+              "total": 58.0
+            },
+            {
+              "key": "betus",
+              "title": "BetUS",
+              "last_update": "2026-11-29T23:40:46Z",
+              "home_spread": -16.0,
+              "total": 58.0
+            },
+            {
+              "key": "betmgm",
+              "title": "BetMGM",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -16.5,
+              "total": 57.5
+            },
+            {
+              "key": "betrivers",
+              "title": "BetRivers",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -16.5,
+              "total": 58.5
+            },
+            {
+              "key": "mybookieag",
+              "title": "MyBookie.ag",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -16.5,
+              "total": 57.5
+            },
+            {
+              "key": "bovada",
+              "title": "Bovada",
+              "last_update": "2026-11-29T23:39:44Z",
+              "home_spread": -16.5,
+              "total": 58.0
+            }
+          ]
         }
       ],
       "latest_pre_kickoff": {
-        "captured_at": "2026-11-29T23:08:58.006944+00:00",
+        "captured_at": "2026-11-29T23:40:47.074622+00:00",
         "commence_time": "2026-12-05T01:00:00Z",
         "consensus_home_spread": -16.5,
         "consensus_total": 58.0,
@@ -1334921,63 +1335032,63 @@
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -16.5,
             "total": 57.5
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -16.5,
             "total": 57.5
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "last_update": "2026-11-29T23:08:14Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -16.0,
             "total": 58.0
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -16.0,
             "total": 58.0
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:46Z",
             "home_spread": -16.0,
             "total": 58.0
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -16.5,
             "total": 57.5
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -16.5,
             "total": 58.5
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -16.5,
             "total": 57.5
           },
           {
             "key": "bovada",
             "title": "Bovada",
-            "last_update": "2026-11-29T23:07:02Z",
+            "last_update": "2026-11-29T23:39:44Z",
             "home_spread": -16.5,
             "total": 58.0
           }
@@ -1336097,10 +1336208,83 @@
               "total": 58.5
             }
           ]
+        },
+        {
+          "captured_at": "2026-11-29T23:40:47.074622+00:00",
+          "commence_time": "2026-12-05T17:00:00Z",
+          "consensus_home_spread": -3.0,
+          "consensus_total": 58.5,
+          "spread_books": 9,
+          "total_books": 9,
+          "books": [
+            {
+              "key": "fanduel",
+              "title": "FanDuel",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -3.5,
+              "total": 58.5
+            },
+            {
+              "key": "draftkings",
+              "title": "DraftKings",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -3.0,
+              "total": 57.5
+            },
+            {
+              "key": "betonlineag",
+              "title": "BetOnline.ag",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -3.0,
+              "total": 58.5
+            },
+            {
+              "key": "lowvig",
+              "title": "LowVig.ag",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -3.0,
+              "total": 58.5
+            },
+            {
+              "key": "betus",
+              "title": "BetUS",
+              "last_update": "2026-11-29T23:40:46Z",
+              "home_spread": -3.0,
+              "total": 58.5
+            },
+            {
+              "key": "betmgm",
+              "title": "BetMGM",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -3.0,
+              "total": 58.5
+            },
+            {
+              "key": "betrivers",
+              "title": "BetRivers",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -3.5,
+              "total": 58.5
+            },
+            {
+              "key": "mybookieag",
+              "title": "MyBookie.ag",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -3.0,
+              "total": 58.0
+            },
+            {
+              "key": "bovada",
+              "title": "Bovada",
+              "last_update": "2026-11-29T23:39:44Z",
+              "home_spread": -3.5,
+              "total": 58.5
+            }
+          ]
         }
       ],
       "latest_pre_kickoff": {
-        "captured_at": "2026-11-29T23:08:58.006944+00:00",
+        "captured_at": "2026-11-29T23:40:47.074622+00:00",
         "commence_time": "2026-12-05T17:00:00Z",
         "consensus_home_spread": -3.0,
         "consensus_total": 58.5,
@@ -1336110,63 +1336294,63 @@
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -3.5,
             "total": 58.5
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -3.0,
             "total": 57.5
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "last_update": "2026-11-29T23:08:14Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -3.0,
             "total": 58.5
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -3.0,
             "total": 58.5
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:46Z",
             "home_spread": -3.0,
             "total": 58.5
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -3.0,
             "total": 58.5
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -3.5,
             "total": 58.5
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -3.0,
             "total": 58.0
           },
           {
             "key": "bovada",
             "title": "Bovada",
-            "last_update": "2026-11-29T23:07:02Z",
+            "last_update": "2026-11-29T23:39:44Z",
             "home_spread": -3.5,
             "total": 58.5
           }
@@ -1336437,10 +1336621,83 @@
               "total": 52.0
             }
           ]
+        },
+        {
+          "captured_at": "2026-11-29T23:40:47.074622+00:00",
+          "commence_time": "2026-12-05T00:00:00Z",
+          "consensus_home_spread": -13.5,
+          "consensus_total": 52.0,
+          "spread_books": 9,
+          "total_books": 9,
+          "books": [
+            {
+              "key": "fanduel",
+              "title": "FanDuel",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -13.5,
+              "total": 52.5
+            },
+            {
+              "key": "betonlineag",
+              "title": "BetOnline.ag",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -13.5,
+              "total": 52.0
+            },
+            {
+              "key": "lowvig",
+              "title": "LowVig.ag",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -13.5,
+              "total": 52.0
+            },
+            {
+              "key": "draftkings",
+              "title": "DraftKings",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -13.5,
+              "total": 51.5
+            },
+            {
+              "key": "mybookieag",
+              "title": "MyBookie.ag",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -13.5,
+              "total": 52.0
+            },
+            {
+              "key": "betus",
+              "title": "BetUS",
+              "last_update": "2026-11-29T23:40:46Z",
+              "home_spread": -13.5,
+              "total": 52.0
+            },
+            {
+              "key": "betmgm",
+              "title": "BetMGM",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -13.5,
+              "total": 51.5
+            },
+            {
+              "key": "betrivers",
+              "title": "BetRivers",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -14.0,
+              "total": 52.5
+            },
+            {
+              "key": "bovada",
+              "title": "Bovada",
+              "last_update": "2026-11-29T23:39:44Z",
+              "home_spread": -13.5,
+              "total": 52.0
+            }
+          ]
         }
       ],
       "latest_pre_kickoff": {
-        "captured_at": "2026-11-29T23:08:58.006944+00:00",
+        "captured_at": "2026-11-29T23:40:47.074622+00:00",
         "commence_time": "2026-12-05T00:00:00Z",
         "consensus_home_spread": -13.5,
         "consensus_total": 52.0,
@@ -1336450,63 +1336707,63 @@
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -13.5,
             "total": 52.5
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "last_update": "2026-11-29T23:08:14Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -13.5,
             "total": 52.0
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -13.5,
             "total": 52.0
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -13.5,
             "total": 51.5
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -13.5,
             "total": 52.0
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:46Z",
             "home_spread": -13.5,
             "total": 52.0
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -13.5,
             "total": 51.5
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -14.0,
             "total": 52.5
           },
           {
             "key": "bovada",
             "title": "Bovada",
-            "last_update": "2026-11-29T23:07:02Z",
+            "last_update": "2026-11-29T23:39:44Z",
             "home_spread": -13.5,
             "total": 52.0
           }
@@ -1336593,10 +1336850,83 @@
               "total": 51.5
             }
           ]
+        },
+        {
+          "captured_at": "2026-11-29T23:40:47.074622+00:00",
+          "commence_time": "2026-12-05T00:00:00Z",
+          "consensus_home_spread": -3.5,
+          "consensus_total": 51.5,
+          "spread_books": 9,
+          "total_books": 9,
+          "books": [
+            {
+              "key": "fanduel",
+              "title": "FanDuel",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -3.5,
+              "total": 51.5
+            },
+            {
+              "key": "draftkings",
+              "title": "DraftKings",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -3.5,
+              "total": 51.5
+            },
+            {
+              "key": "betonlineag",
+              "title": "BetOnline.ag",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -3.5,
+              "total": 51.5
+            },
+            {
+              "key": "lowvig",
+              "title": "LowVig.ag",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -3.5,
+              "total": 51.5
+            },
+            {
+              "key": "betus",
+              "title": "BetUS",
+              "last_update": "2026-11-29T23:40:46Z",
+              "home_spread": -3.5,
+              "total": 51.5
+            },
+            {
+              "key": "mybookieag",
+              "title": "MyBookie.ag",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -3.0,
+              "total": 51.5
+            },
+            {
+              "key": "betmgm",
+              "title": "BetMGM",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -3.5,
+              "total": 51.5
+            },
+            {
+              "key": "betrivers",
+              "title": "BetRivers",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -3.0,
+              "total": 52.5
+            },
+            {
+              "key": "bovada",
+              "title": "Bovada",
+              "last_update": "2026-11-29T23:39:44Z",
+              "home_spread": -3.0,
+              "total": 51.5
+            }
+          ]
         }
       ],
       "latest_pre_kickoff": {
-        "captured_at": "2026-11-29T23:08:58.006944+00:00",
+        "captured_at": "2026-11-29T23:40:47.074622+00:00",
         "commence_time": "2026-12-05T00:00:00Z",
         "consensus_home_spread": -3.5,
         "consensus_total": 51.5,
@@ -1336606,63 +1336936,63 @@
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -3.5,
             "total": 51.5
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -3.5,
             "total": 51.5
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "last_update": "2026-11-29T23:08:14Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -3.5,
             "total": 51.5
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -3.5,
             "total": 51.5
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:46Z",
             "home_spread": -3.5,
             "total": 51.5
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -3.0,
             "total": 51.5
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -3.5,
             "total": 51.5
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -3.0,
             "total": 52.5
           },
           {
             "key": "bovada",
             "title": "Bovada",
-            "last_update": "2026-11-29T23:07:02Z",
+            "last_update": "2026-11-29T23:39:44Z",
             "home_spread": -3.0,
             "total": 51.5
           }
@@ -1336742,10 +1337072,76 @@
               "total": 61.0
             }
           ]
+        },
+        {
+          "captured_at": "2026-11-29T23:40:47.074622+00:00",
+          "commence_time": "2026-12-05T01:00:00Z",
+          "consensus_home_spread": -2.75,
+          "consensus_total": 61.5,
+          "spread_books": 8,
+          "total_books": 8,
+          "books": [
+            {
+              "key": "draftkings",
+              "title": "DraftKings",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -2.5,
+              "total": 61.5
+            },
+            {
+              "key": "fanduel",
+              "title": "FanDuel",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -2.5,
+              "total": 61.5
+            },
+            {
+              "key": "mybookieag",
+              "title": "MyBookie.ag",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -3.0,
+              "total": 61.0
+            },
+            {
+              "key": "betonlineag",
+              "title": "BetOnline.ag",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -3.0,
+              "total": 61.5
+            },
+            {
+              "key": "betrivers",
+              "title": "BetRivers",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -2.5,
+              "total": 61.5
+            },
+            {
+              "key": "betmgm",
+              "title": "BetMGM",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -3.0,
+              "total": 61.5
+            },
+            {
+              "key": "betus",
+              "title": "BetUS",
+              "last_update": "2026-11-29T23:40:46Z",
+              "home_spread": -3.0,
+              "total": 61.5
+            },
+            {
+              "key": "bovada",
+              "title": "Bovada",
+              "last_update": "2026-11-29T23:39:44Z",
+              "home_spread": -2.5,
+              "total": 61.0
+            }
+          ]
         }
       ],
       "latest_pre_kickoff": {
-        "captured_at": "2026-11-29T23:08:58.006944+00:00",
+        "captured_at": "2026-11-29T23:40:47.074622+00:00",
         "commence_time": "2026-12-05T01:00:00Z",
         "consensus_home_spread": -2.75,
         "consensus_total": 61.5,
@@ -1336755,56 +1337151,56 @@
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -2.5,
             "total": 61.5
           },
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -2.5,
             "total": 61.5
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -3.0,
             "total": 61.0
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "last_update": "2026-11-29T23:08:14Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -3.0,
             "total": 61.5
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -2.5,
             "total": 61.5
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -3.0,
             "total": 61.5
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:46Z",
             "home_spread": -3.0,
             "total": 61.5
           },
           {
             "key": "bovada",
             "title": "Bovada",
-            "last_update": "2026-11-29T23:07:02Z",
+            "last_update": "2026-11-29T23:39:44Z",
             "home_spread": -2.5,
             "total": 61.0
           }
@@ -1336890,10 +1337286,82 @@
               "total": 49.0
             }
           ]
+        },
+        {
+          "captured_at": "2026-11-29T23:40:47.074622+00:00",
+          "commence_time": "2026-12-05T17:00:00Z",
+          "consensus_home_spread": 7.5,
+          "consensus_total": 49.5,
+          "spread_books": 8,
+          "total_books": 9,
+          "books": [
+            {
+              "key": "fanduel",
+              "title": "FanDuel",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": 7.5,
+              "total": 49.5
+            },
+            {
+              "key": "draftkings",
+              "title": "DraftKings",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": 7.5,
+              "total": 49.5
+            },
+            {
+              "key": "mybookieag",
+              "title": "MyBookie.ag",
+              "last_update": "2026-11-29T23:38:59Z",
+              "total": 49.5
+            },
+            {
+              "key": "betonlineag",
+              "title": "BetOnline.ag",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": 7.5,
+              "total": 49.5
+            },
+            {
+              "key": "lowvig",
+              "title": "LowVig.ag",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": 7.5,
+              "total": 49.5
+            },
+            {
+              "key": "betmgm",
+              "title": "BetMGM",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": 7.5,
+              "total": 49.5
+            },
+            {
+              "key": "betus",
+              "title": "BetUS",
+              "last_update": "2026-11-29T23:40:46Z",
+              "home_spread": 7.5,
+              "total": 49.5
+            },
+            {
+              "key": "betrivers",
+              "title": "BetRivers",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": 7.5,
+              "total": 50.5
+            },
+            {
+              "key": "bovada",
+              "title": "Bovada",
+              "last_update": "2026-11-29T23:39:44Z",
+              "home_spread": 8.0,
+              "total": 49.0
+            }
+          ]
         }
       ],
       "latest_pre_kickoff": {
-        "captured_at": "2026-11-29T23:08:58.006944+00:00",
+        "captured_at": "2026-11-29T23:40:47.074622+00:00",
         "commence_time": "2026-12-05T17:00:00Z",
         "consensus_home_spread": 7.5,
         "consensus_total": 49.5,
@@ -1336903,62 +1337371,62 @@
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": 7.5,
             "total": 49.5
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": 7.5,
             "total": 49.5
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "total": 49.5
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "last_update": "2026-11-29T23:08:14Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": 7.5,
             "total": 49.5
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": 7.5,
             "total": 49.5
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": 7.5,
             "total": 49.5
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:46Z",
             "home_spread": 7.5,
             "total": 49.5
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": 7.5,
             "total": 50.5
           },
           {
             "key": "bovada",
             "title": "Bovada",
-            "last_update": "2026-11-29T23:07:02Z",
+            "last_update": "2026-11-29T23:39:44Z",
             "home_spread": 8.0,
             "total": 49.0
           }
@@ -1337045,10 +1337513,83 @@
               "total": 44.5
             }
           ]
+        },
+        {
+          "captured_at": "2026-11-29T23:40:47.074622+00:00",
+          "commence_time": "2026-12-05T21:00:00Z",
+          "consensus_home_spread": -9.5,
+          "consensus_total": 44.5,
+          "spread_books": 9,
+          "total_books": 9,
+          "books": [
+            {
+              "key": "draftkings",
+              "title": "DraftKings",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -9.5,
+              "total": 44.5
+            },
+            {
+              "key": "fanduel",
+              "title": "FanDuel",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -9.5,
+              "total": 44.5
+            },
+            {
+              "key": "mybookieag",
+              "title": "MyBookie.ag",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -9.5,
+              "total": 44.5
+            },
+            {
+              "key": "lowvig",
+              "title": "LowVig.ag",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -9.5,
+              "total": 44.5
+            },
+            {
+              "key": "betonlineag",
+              "title": "BetOnline.ag",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -9.5,
+              "total": 44.5
+            },
+            {
+              "key": "betmgm",
+              "title": "BetMGM",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -9.5,
+              "total": 44.5
+            },
+            {
+              "key": "betus",
+              "title": "BetUS",
+              "last_update": "2026-11-29T23:40:46Z",
+              "home_spread": -9.5,
+              "total": 44.5
+            },
+            {
+              "key": "betrivers",
+              "title": "BetRivers",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -9.5,
+              "total": 44.5
+            },
+            {
+              "key": "bovada",
+              "title": "Bovada",
+              "last_update": "2026-11-29T23:39:44Z",
+              "home_spread": -9.0,
+              "total": 44.5
+            }
+          ]
         }
       ],
       "latest_pre_kickoff": {
-        "captured_at": "2026-11-29T23:08:58.006944+00:00",
+        "captured_at": "2026-11-29T23:40:47.074622+00:00",
         "commence_time": "2026-12-05T21:00:00Z",
         "consensus_home_spread": -9.5,
         "consensus_total": 44.5,
@@ -1337058,63 +1337599,63 @@
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -9.5,
             "total": 44.5
           },
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -9.5,
             "total": 44.5
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -9.5,
             "total": 44.5
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -9.5,
             "total": 44.5
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "last_update": "2026-11-29T23:08:14Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -9.5,
             "total": 44.5
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -9.5,
             "total": 44.5
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:46Z",
             "home_spread": -9.5,
             "total": 44.5
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -9.5,
             "total": 44.5
           },
           {
             "key": "bovada",
             "title": "Bovada",
-            "last_update": "2026-11-29T23:07:02Z",
+            "last_update": "2026-11-29T23:39:44Z",
             "home_spread": -9.0,
             "total": 44.5
           }
@@ -1337201,10 +1337742,83 @@
               "total": 39.5
             }
           ]
+        },
+        {
+          "captured_at": "2026-11-29T23:40:47.074622+00:00",
+          "commence_time": "2026-12-06T01:00:00Z",
+          "consensus_home_spread": 14.0,
+          "consensus_total": 39.0,
+          "spread_books": 9,
+          "total_books": 9,
+          "books": [
+            {
+              "key": "draftkings",
+              "title": "DraftKings",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -14.0,
+              "total": 38.5
+            },
+            {
+              "key": "fanduel",
+              "title": "FanDuel",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -13.5,
+              "total": 38.5
+            },
+            {
+              "key": "betonlineag",
+              "title": "BetOnline.ag",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -14.0,
+              "total": 39.0
+            },
+            {
+              "key": "lowvig",
+              "title": "LowVig.ag",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -14.0,
+              "total": 39.0
+            },
+            {
+              "key": "mybookieag",
+              "title": "MyBookie.ag",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -14.0,
+              "total": 39.5
+            },
+            {
+              "key": "betmgm",
+              "title": "BetMGM",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -14.0,
+              "total": 38.5
+            },
+            {
+              "key": "betus",
+              "title": "BetUS",
+              "last_update": "2026-11-29T23:40:46Z",
+              "home_spread": -14.0,
+              "total": 39.0
+            },
+            {
+              "key": "betrivers",
+              "title": "BetRivers",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -14.0,
+              "total": 39.5
+            },
+            {
+              "key": "bovada",
+              "title": "Bovada",
+              "last_update": "2026-11-29T23:39:44Z",
+              "home_spread": -14.0,
+              "total": 39.5
+            }
+          ]
         }
       ],
       "latest_pre_kickoff": {
-        "captured_at": "2026-11-29T23:08:58.006944+00:00",
+        "captured_at": "2026-11-29T23:40:47.074622+00:00",
         "commence_time": "2026-12-06T01:00:00Z",
         "consensus_home_spread": 14.0,
         "consensus_total": 39.0,
@@ -1337214,63 +1337828,63 @@
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -14.0,
             "total": 38.5
           },
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -13.5,
-            "total": 39.5
+            "total": 38.5
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "last_update": "2026-11-29T23:08:14Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -14.0,
             "total": 39.0
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -14.0,
             "total": 39.0
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -14.0,
             "total": 39.5
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -14.0,
             "total": 38.5
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:46Z",
             "home_spread": -14.0,
             "total": 39.0
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -14.0,
             "total": 39.5
           },
           {
             "key": "bovada",
             "title": "Bovada",
-            "last_update": "2026-11-29T23:07:02Z",
+            "last_update": "2026-11-29T23:39:44Z",
             "home_spread": -14.0,
             "total": 39.5
           }
@@ -1337357,10 +1337971,83 @@
               "total": 52.5
             }
           ]
+        },
+        {
+          "captured_at": "2026-11-29T23:40:47.074622+00:00",
+          "commence_time": "2026-12-06T01:00:00Z",
+          "consensus_home_spread": -7.5,
+          "consensus_total": 52.0,
+          "spread_books": 9,
+          "total_books": 9,
+          "books": [
+            {
+              "key": "fanduel",
+              "title": "FanDuel",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -7.5,
+              "total": 52.5
+            },
+            {
+              "key": "lowvig",
+              "title": "LowVig.ag",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -7.5,
+              "total": 52.0
+            },
+            {
+              "key": "betonlineag",
+              "title": "BetOnline.ag",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -7.5,
+              "total": 52.0
+            },
+            {
+              "key": "draftkings",
+              "title": "DraftKings",
+              "last_update": "2026-11-29T23:40:11Z",
+              "home_spread": -7.5,
+              "total": 51.5
+            },
+            {
+              "key": "betus",
+              "title": "BetUS",
+              "last_update": "2026-11-29T23:40:46Z",
+              "home_spread": -7.5,
+              "total": 52.0
+            },
+            {
+              "key": "mybookieag",
+              "title": "MyBookie.ag",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -7.5,
+              "total": 52.0
+            },
+            {
+              "key": "betmgm",
+              "title": "BetMGM",
+              "last_update": "2026-11-29T23:38:59Z",
+              "home_spread": -7.5,
+              "total": 52.5
+            },
+            {
+              "key": "betrivers",
+              "title": "BetRivers",
+              "last_update": "2026-11-29T23:39:39Z",
+              "home_spread": -7.5,
+              "total": 53.5
+            },
+            {
+              "key": "bovada",
+              "title": "Bovada",
+              "last_update": "2026-11-29T23:39:44Z",
+              "home_spread": -7.5,
+              "total": 52.5
+            }
+          ]
         }
       ],
       "latest_pre_kickoff": {
-        "captured_at": "2026-11-29T23:08:58.006944+00:00",
+        "captured_at": "2026-11-29T23:40:47.074622+00:00",
         "commence_time": "2026-12-06T01:00:00Z",
         "consensus_home_spread": -7.5,
         "consensus_total": 52.0,
@@ -1337370,63 +1338057,63 @@
           {
             "key": "fanduel",
             "title": "FanDuel",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -7.5,
             "total": 52.5
           },
           {
             "key": "lowvig",
             "title": "LowVig.ag",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -7.5,
             "total": 52.0
           },
           {
             "key": "betonlineag",
             "title": "BetOnline.ag",
-            "last_update": "2026-11-29T23:08:14Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -7.5,
             "total": 52.0
           },
           {
             "key": "draftkings",
             "title": "DraftKings",
-            "last_update": "2026-11-29T23:08:50Z",
+            "last_update": "2026-11-29T23:40:11Z",
             "home_spread": -7.5,
             "total": 51.5
           },
           {
             "key": "betus",
             "title": "BetUS",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:40:46Z",
             "home_spread": -7.5,
             "total": 52.0
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -7.5,
             "total": 52.0
           },
           {
             "key": "betmgm",
             "title": "BetMGM",
-            "last_update": "2026-11-29T23:08:52Z",
+            "last_update": "2026-11-29T23:38:59Z",
             "home_spread": -7.5,
             "total": 52.5
           },
           {
             "key": "betrivers",
             "title": "BetRivers",
-            "last_update": "2026-11-29T23:08:51Z",
+            "last_update": "2026-11-29T23:39:39Z",
             "home_spread": -7.5,
             "total": 53.5
           },
           {
             "key": "bovada",
             "title": "Bovada",
-            "last_update": "2026-11-29T23:07:02Z",
+            "last_update": "2026-11-29T23:39:44Z",
             "home_spread": -7.5,
             "total": 52.5
           }
@@ -1337434,7 +1338121,7 @@
       }
     }
   },
-  "generated_at": "2026-11-29T23:08:58.006944+00:00",
+  "generated_at": "2026-11-29T23:40:47.074622+00:00",
   "consensus_method": "median across available US bookmakers; final strictly pre-kickoff snapshot is official close",
   "last_capture": {
     "events_returned": 11,
@@ -1337449,8 +1338136,8 @@
         "commence_time": "2026-12-05T02:00:00Z"
       }
     ],
-    "requests_remaining": "320",
-    "requests_used": "180",
+    "requests_remaining": "318",
+    "requests_used": "182",
     "request_cost": "2"
   }
 }
