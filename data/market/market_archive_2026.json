@@ -1344870,20 +1344870,15 @@
       }
     }
   },
-  "generated_at": "2026-12-19T17:59:44.920516+00:00",
+  "generated_at": "2026-12-19T20:59:25.770745+00:00",
   "consensus_method": "median across available US bookmakers; final strictly pre-kickoff snapshot is official close",
   "last_capture": {
-    "events_returned": 39,
+    "events_returned": 37,
     "matched": 0,
     "captured": 0,
     "skipped_live": 1,
-    "unmatched_count": 38,
+    "unmatched_count": 36,
     "unmatched_sample": [
-      {
-        "home": "Texas Longhorns",
-        "away": "Boise State Broncos",
-        "commence_time": "2026-12-19T20:30:00Z"
-      },
       {
         "home": "Miami Hurricanes",
         "away": "Texas Tech Red Raiders",
@@ -1344978,10 +1344973,15 @@
         "home": "Arizona Wildcats",
         "away": "Duke Blue Devils",
         "commence_time": "2026-12-28T22:00:00Z"
+      },
+      {
+        "home": "South Carolina Gamecocks",
+        "away": "East Carolina Pirates",
+        "commence_time": "2026-12-29T19:00:00Z"
       }
     ],
-    "requests_remaining": "418",
-    "requests_used": "82",
+    "requests_remaining": "416",
+    "requests_used": "84",
     "request_cost": "2"
   }
 }
