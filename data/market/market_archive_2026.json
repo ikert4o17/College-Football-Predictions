@@ -1344870,19 +1344870,19 @@
       }
     }
   },
-  "generated_at": "2026-12-18T20:14:56.611032+00:00",
+  "generated_at": "2026-12-19T00:58:22.736295+00:00",
   "consensus_method": "median across available US bookmakers; final strictly pre-kickoff snapshot is official close",
   "last_capture": {
-    "events_returned": 43,
+    "events_returned": 42,
     "matched": 0,
     "captured": 0,
-    "skipped_live": 1,
+    "skipped_live": 0,
     "unmatched_count": 42,
     "unmatched_sample": [
       {
         "home": "BYU Cougars",
         "away": "Indiana Hoosiers",
-        "commence_time": "2026-12-19T01:00:00Z"
+        "commence_time": "2026-12-19T01:10:00Z"
       },
       {
         "home": "Tennessee Volunteers",
@@ -1344980,8 +1344980,8 @@
         "commence_time": "2026-12-27T00:30:00Z"
       }
     ],
-    "requests_remaining": "426",
-    "requests_used": "74",
+    "requests_remaining": "424",
+    "requests_used": "76",
     "request_cost": "2"
   }
 }
