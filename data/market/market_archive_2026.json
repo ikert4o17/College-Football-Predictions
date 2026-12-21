@@ -1344870,14 +1344870,14 @@
       }
     }
   },
-  "generated_at": "2026-12-20T21:03:57.868210+00:00",
+  "generated_at": "2026-12-21T03:54:02.999299+00:00",
   "consensus_method": "median across available US bookmakers; final strictly pre-kickoff snapshot is official close",
   "last_capture": {
-    "events_returned": 35,
+    "events_returned": 43,
     "matched": 0,
     "captured": 0,
     "skipped_live": 0,
-    "unmatched_count": 35,
+    "unmatched_count": 43,
     "unmatched_sample": [
       {
         "home": "Middle Tennessee Blue Raiders",
@@ -1344980,8 +1344980,8 @@
         "commence_time": "2026-12-29T22:30:00Z"
       }
     ],
-    "requests_remaining": "406",
-    "requests_used": "94",
+    "requests_remaining": "404",
+    "requests_used": "96",
     "request_cost": "2"
   }
 }
