@@ -1344870,13 +1344870,13 @@
       }
     }
   },
-  "generated_at": "2026-12-23T04:44:21.249834+00:00",
+  "generated_at": "2026-12-23T13:04:24.386132+00:00",
   "consensus_method": "median across available US bookmakers; final strictly pre-kickoff snapshot is official close",
   "last_capture": {
-    "events_returned": 39,
+    "events_returned": 38,
     "matched": 0,
     "captured": 0,
-    "skipped_live": 1,
+    "skipped_live": 0,
     "unmatched_count": 38,
     "unmatched_sample": [
       {
@@ -1344980,8 +1344980,8 @@
         "commence_time": "2026-12-31T17:00:00Z"
       }
     ],
-    "requests_remaining": "394",
-    "requests_used": "106",
+    "requests_remaining": "392",
+    "requests_used": "108",
     "request_cost": "2"
   }
 }
