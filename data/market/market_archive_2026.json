@@ -1344870,24 +1344870,19 @@
       }
     }
   },
-  "generated_at": "2026-12-23T13:04:24.386132+00:00",
+  "generated_at": "2026-12-23T22:33:08.782836+00:00",
   "consensus_method": "median across available US bookmakers; final strictly pre-kickoff snapshot is official close",
   "last_capture": {
-    "events_returned": 38,
+    "events_returned": 37,
     "matched": 0,
     "captured": 0,
     "skipped_live": 0,
-    "unmatched_count": 38,
+    "unmatched_count": 37,
     "unmatched_sample": [
-      {
-        "home": "Jacksonville State Gamecocks",
-        "away": "Louisiana Ragin Cajuns",
-        "commence_time": "2026-12-23T19:00:00Z"
-      },
       {
         "home": "Air Force Falcons",
         "away": "UTSA Roadrunners",
-        "commence_time": "2026-12-23T22:30:00Z"
+        "commence_time": "2026-12-23T22:35:00Z"
       },
       {
         "home": "Oregon State Beavers",
@@ -1344978,10 +1344973,15 @@
         "home": "Nebraska Cornhuskers",
         "away": "Florida Gators",
         "commence_time": "2026-12-31T17:00:00Z"
+      },
+      {
+        "home": "UCLA Bruins",
+        "away": "SMU Mustangs",
+        "commence_time": "2026-12-31T19:00:00Z"
       }
     ],
-    "requests_remaining": "392",
-    "requests_used": "108",
+    "requests_remaining": "390",
+    "requests_used": "110",
     "request_cost": "2"
   }
 }
