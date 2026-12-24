@@ -1344870,20 +1344870,15 @@
       }
     }
   },
-  "generated_at": "2026-12-24T12:59:17.088238+00:00",
+  "generated_at": "2026-12-24T19:44:15.473628+00:00",
   "consensus_method": "median across available US bookmakers; final strictly pre-kickoff snapshot is official close",
   "last_capture": {
     "events_returned": 34,
     "matched": 0,
     "captured": 0,
-    "skipped_live": 0,
-    "unmatched_count": 34,
+    "skipped_live": 1,
+    "unmatched_count": 33,
     "unmatched_sample": [
-      {
-        "home": "Tulane Green Wave",
-        "away": "Wyoming Cowboys",
-        "commence_time": "2026-12-24T19:30:00Z"
-      },
       {
         "home": "UNLV Rebels",
         "away": "San Diego State Aztecs",
@@ -1344978,10 +1344973,15 @@
         "home": "Notre Dame Fighting Irish",
         "away": "Iowa Hawkeyes",
         "commence_time": "2027-01-01T17:00:00Z"
+      },
+      {
+        "home": "Georgia Bulldogs",
+        "away": "BYU Cougars",
+        "commence_time": "2027-01-01T21:00:00Z"
       }
     ],
-    "requests_remaining": "386",
-    "requests_used": "114",
+    "requests_remaining": "384",
+    "requests_used": "116",
     "request_cost": "2"
   }
 }
