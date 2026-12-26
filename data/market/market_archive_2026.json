@@ -1344870,25 +1344870,15 @@
       }
     }
   },
-  "generated_at": "2026-12-26T17:10:12.265529+00:00",
+  "generated_at": "2026-12-26T21:14:47.345721+00:00",
   "consensus_method": "median across available US bookmakers; final strictly pre-kickoff snapshot is official close",
   "last_capture": {
-    "events_returned": 32,
+    "events_returned": 31,
     "matched": 0,
     "captured": 0,
-    "skipped_live": 1,
-    "unmatched_count": 31,
+    "skipped_live": 2,
+    "unmatched_count": 29,
     "unmatched_sample": [
-      {
-        "home": "Pittsburgh Panthers",
-        "away": "James Madison Dukes",
-        "commence_time": "2026-12-26T19:00:00Z"
-      },
-      {
-        "home": "North Carolina Tar Heels",
-        "away": "Illinois Fighting Illini",
-        "commence_time": "2026-12-26T20:30:00Z"
-      },
       {
         "home": "Central Michigan Chippewas",
         "away": "Marshall Thundering Herd",
@@ -1344978,10 +1344968,20 @@
         "home": "Wisconsin Badgers",
         "away": "Oklahoma Sooners",
         "commence_time": "2027-01-02T17:00:00Z"
+      },
+      {
+        "home": "Louisiana Tech Bulldogs",
+        "away": "Memphis Tigers",
+        "commence_time": "2027-01-02T20:30:00Z"
+      },
+      {
+        "home": "North Dakota State Bison",
+        "away": "Ohio Bobcats",
+        "commence_time": "2027-01-02T21:30:00Z"
       }
     ],
-    "requests_remaining": "368",
-    "requests_used": "132",
+    "requests_remaining": "366",
+    "requests_used": "134",
     "request_cost": "2"
   }
 }
