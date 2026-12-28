@@ -1344870,7 +1344870,7 @@
       }
     }
   },
-  "generated_at": "2026-12-28T04:43:29.525241+00:00",
+  "generated_at": "2026-12-28T15:31:50.959879+00:00",
   "consensus_method": "median across available US bookmakers; final strictly pre-kickoff snapshot is official close",
   "last_capture": {
     "events_returned": 27,
@@ -1344980,8 +1344980,8 @@
         "commence_time": "2027-01-15T00:30:00Z"
       }
     ],
-    "requests_remaining": "356",
-    "requests_used": "144",
+    "requests_remaining": "354",
+    "requests_used": "146",
     "request_cost": "2"
   }
 }
